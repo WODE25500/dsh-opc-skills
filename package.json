@@ -1,0 +1,51 @@
+{
+  "name": "dsh-opc-skills",
+  "version": "0.1.0",
+  "description": "Solopreneur skills for DeepSeek Harness, adapted from ReScienceLab/opc-skills.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "skills",
+    "README.md",
+    "THIRD_PARTY_NOTICES.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "opc-skills",
+    "skills",
+    "solopreneur",
+    "seo",
+    "geo",
+    "logo"
+  ],
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": ">=4.0.1 <5",
+    "@deepseek-ai/dsh-skill": ">=0.1.0-rc.6 <0.2.0"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "4.0.1",
+    "@deepseek-ai/dsh-skill": "0.1.0-rc.6",
+    "@types/node": "^24.0.0",
+    "typescript": "^6.0.0"
+  },
+  "packageManager": "pnpm@11.19.0"
+}
