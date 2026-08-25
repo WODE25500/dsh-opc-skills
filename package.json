@@ -13,9 +13,15 @@
     },
     "./package.json": "./package.json"
   },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
   "files": [
     "dist",
     "skills",
+    "cordis.patch.yml",
     "README.md",
     "THIRD_PARTY_NOTICES.md",
     "LICENSE"

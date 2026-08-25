@@ -13,8 +13,6 @@ import '@deepseek-ai/dsh-skill'
 export const name = 'opc-skills'
 export const inject = ['skills']
 
-const PACKAGE_ROOT = fileURLToPath(new URL('../', import.meta.url))
-
 interface BundledSkill {
   /** Registered skill name (DSH-prefixed). */
   name: string
@@ -86,7 +84,7 @@ export function apply(ctx: Context): void {
     ctx.skills.register({
       name: skill.name,
       description: skill.description,
-      content: readFileSync(new URL(`${skill.dir}/SKILL.md`, import.meta.url), 'utf8'),
+      content: readFileSync(new URL(`../${skill.dir}/SKILL.md`, import.meta.url), 'utf8'),
       source: 'bundled',
       // Resolve the skill's own scripts/references relative to its folder.
       resourceBase: { kind: 'directory', path: fileURLToPath(dir) },

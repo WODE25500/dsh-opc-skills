@@ -1,0 +1,4 @@
+# Added when a DeepSeek Harness profile installs the dsh-opc-skills bundle.
+- insert:
+    - id: opc-skills
+      name: dsh-opc-skills
